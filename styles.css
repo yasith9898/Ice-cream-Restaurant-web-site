@@ -1,0 +1,189 @@
+nav{
+    background-color: #FFE142;
+    font-weight:bolder;
+    font-family: 'poppins';
+    font-style: normal;
+    color:#000000;
+}
+.custom-brand{
+    margin-left: 90px; /* Adjust this value as needed */
+
+}
+.product-img {
+  object-fit: cover; /* Ensures the image covers the area */
+  height: 350px; /* Set a fixed height for all images */
+  box-shadow: inset 0 0 10px rgba(170, 146, 146, 0.5); /* Inner shadow */
+  border: 1px solid #080808; /* Stroke color */
+  border-radius: 10px;
+  background-color: #3d2626;
+}
+
+
+header{
+    background-color: #FFE142;
+}
+h1{
+    color:#650006;
+}
+.about{
+    color: #650006;
+}
+/* Container for the feature with rounded rectangle */
+.rounded-rectangle {
+    background-color: #FFE142;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+
+  .feature-text {
+    display: flex; /* Use flexbox for text layout */
+    
+  }
+
+  .taste-section h3 {
+    margin: 0; /* Remove default margin for the h3 */
+  }
+
+  .taste-section p {
+    margin: 0; /* Remove default margin for the paragraph */
+  }
+  footer{
+    background-color: #FFE142;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Styles for small screens */
+@media (max-width: 575.98px) {
+    .hero-section h1 {
+        font-size: 2.5rem; /* Smaller font size for mobile devices */
+        text-align: center; /* Center the text */
+    }
+    .rounded-rectangle {
+        flex-direction: column; /* Stack the circle and text vertically */
+        text-align: center;
+        padding: 15px; /* Reduce padding to fit content better on smaller screens */
+    }
+
+    h1 .circle {
+    
+            width: 16px; /* Width of the circle */
+            height: 16px; /* Height of the circle */
+            font-size: 15px; /* Adjust font size for mobile devices */
+            display: flex;
+
+            justify-content: center; /* Horizontally center content */
+            align-items: center; /* Vertically center content */
+            margin: 0; /* Remove right margin */
+            margin-bottom: 10px; /* Add margin below the circle for spacing */
+        }
+    }
+
+    .rounded-rectangle h3 {
+        font-size: 1.1rem; /* Slightly reduce font size of headers */
+        text-align: center;
+        margin: 10px 0;
+        
+    }
+
+    .rounded-rectangle p {
+        font-size: 0.9rem; /* Slightly reduce font size of paragraph text */
+        text-align: left;
+        gap: 50px;
+    }
+
+    /* Adjust the box shadow for mobile */
+    .rounded-rectangle {
+        box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1); /* Reduce shadow size for mobile */
+    }
+    .community-section .col-md-4 {
+        margin-bottom: 30px; /* Add more space between the columns on small screens */
+      }
+    
+      .community-section img {
+        width: 120px; /* Resize the images for smaller screens */
+        height: 120px;
+      }
+    
+      .community-section h3 {
+        font-size: 1.2rem; /* Reduce heading size on small screens */
+        font-weight: bold;
+        line-height: 1rem;
+        gap: 1rem;
+        
+      }
+    
+      .community-section p {
+        font-size: 1rem; /* Reduce paragraph size */
+
+      }
+    
+
+/* Styles for medium screens */
+@media (min-width: 576px) and (max-width: 767.98px) {
+    .hero-section h1 {
+        font-size: 3rem; /* Adjust font size for small tablets */
+        text-align: left; /* Align text to the left */
+    }
+    .rounded-rectangle {
+        flex-direction: column; /* Stack the circle and text vertically */
+        text-align: center;
+    }
+    .circle {
+        margin-right: 10px; /* Remove right margin for small screens */
+        margin-bottom: 10px; /* Add margin below circle for spacing */
+    }
+    .community-section .col-md-4 {
+        margin-bottom: 20px; /* Slightly reduce the gap between columns */
+      }
+    
+      .community-section img {
+        width: 130px; /* Adjust image size for medium screens */
+        height: 130px;
+      }
+      .community-section h3 {
+        font-size: 1.2rem; /* Reduce heading size on small screens */
+        font-weight: bold;
+      }
+    
+}
+
+/* Styles for large screens and above */
+@media (min-width: 768px) {
+    .hero-section h1 {
+        font-size: 4rem; /* Larger font size for desktops */
+        text-align: left; /* Align text to the left */
+    }
+    .circle {
+        margin-right: 50px; /* More space between circle and text for medium and larger screens */
+    
+    }
+    .community-section .col-md-4 {
+        margin-bottom: 2rem; /* Remove any extra margin on larger screens */
+      }
+    
+      .community-section img {
+        width: 150px; /* Keep image size consistent on larger screens */
+        height: 150px;
+      }
+      .community-section h3 {
+        font-size: 1.3rem; /* Reduce heading size on small screens */
+        font-weight: bold;
+      }
+    
+}
